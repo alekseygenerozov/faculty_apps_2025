@@ -93,90 +93,71 @@
 \rhead{\textbf{Aleksey Generozov}} \lhead{\textbf{Research statement}}
 {\noindent \textit{\textbf{\large Multiple formation and evolution in galactic nuclei and beyond}}}
 \vspace{2mm}
-% Introduction: Motivate why readers should care about galactic nuclei and multiple stars.
-% Use existing proposal as a starting point(!) – Port this over to Latex.
-
 Most massive galaxies contain supermassive black holes (SMBHs) at their center, with masses ranging from a million to ten billion times that of the sun. SMBH masses correlate with the velocity dispersions of stars far from their gravitational influence. One explanation for this phenomenon is black hole feedback. Material falling into black holes releases a significant amount of energy, affecting star formation and expelling a portion of a galaxy’s baryons. Thus,
 feedback explains why the observed abundance of baryons in galaxies is smaller than the mean cosmic abundance.
-%]-->Make this shorter?
 
 Our Galactic Center, Sgr A*, offers a unique opportunity to study SMBHs and their environments. It is the only place where we can directly observe stellar orbits around an SMBH. In particular, the closest known stars to the SMBH (the S-stars) have been the subject of intense decades long study. Historically, these orbits provided crucial evidence for the existence of black holes, as recognized by the 2020 Nobel Prize in Physics. The orbits are still used for stringent tests of general relativity.
 
 Multiple stars are connected to much of the phenomenology of the Galactic Center and other galactic nuclei. For example, the disruptions of stellar multiples likely explain the presence of young stars very close to Sgr A*. Currently, the formation of multiple stars in this environment is still not well understood, though the development of novel numerical tools means it can be addressed in the near future. For example, \textsc{Starforge} project provides high fidelity MHD simulations of star forming regions \citep{grudic+2021Starforge}. \textbf{My group will adapt this simulation framework to model the formation of multiple systems in the Galactic Center environment, building on my previous work on multiples within the \textsc{Starforge} collaboration, my expertise on the Galactic Center environment, and my existing collaboration with the IR observational group at MPE.}
 
-\textbf{My group will also analyze neglected aspects of multiple dynamics in galactic nuclei.} In particular, we will perform an analytic study of the tidal disruption of higher order multiples. While many studies (including \citealp{generozov+2025}) have shown binary disruptions can explain the innermost stars in our Galaxy, none have looked at disruptions of higher multiples. However, many of the innermost stars are massive B stars, and most B-stars are found in higher order multiples. 
+Multiple stars are also connected to the formation of gravitational wave sources.
+With of order a hundred black hole-black hole mergers detected by the LIGO/VIRGO there is a rising demand for population synthesis studies to understand the origins of the observed population. However, existing studies generally start with binary systems rather than higher multiples, though the latter is the more likely initial condition given the observed multiplicity statistics of massive stars. \textbf{My group will use the multiple population synthesis code, MSE \citep{hamers+2021}, to quantify the effect of outer companions on the production of gravitational wave sources.}
 
-Similarly, the role of higher order multiples is often neglected in the formation of gravitational wave sources. With of order a hundred black hole-black hole mergers detected by the LIGO/VIRGO there is a rising demand for population synthesis studies to understand the origins of the observed population. However, existing studies generally start with binary systems rather than higher multiples, though the latter is the more likely initial condition given the observed multiplicity statistics of massive stars. \textbf{My group will use the multiple population synthesis code, MSE \citep{hamers+2021}, to quantify the effect of outer companions on the production of gravitational wave sources.}
-
-Here I outline the main research directions I plan to pursue over the next five years.
-% [Need to give more detail on \textsc{Starforge},]
-% [Introduction to the last project.] 
+My group will establish a research program centered on stellar multiples and their far-reaching astrophysical consequences. Over the next five years we will pursue two complementary thrusts: (1) adapting next-generation star formation simulations to model the formation of multiple systems in the unique environment of the Galactic Center, and (2) developing population synthesis models that quantify how higher-order multiples influence the production of gravitational wave sources. 
 
 \subsubsection*{Multiple formation in the Galactic Center}
-% (Connection to disruptions, stellar winds)
-%%Be sure we introduce the S-star cluster beforehand...
 Binary and multiple star systems play a crucial role in the Galactic Center environment. Tidal disruptions of binary stars are the likely source of the close-in S-star cluster and hypervelocity stars \citep{hills1988,Gou+03} (a binary disruption origin is consistent with the latest observations of the Galactic Center \citealp{generozov+2025}). Additionally, colliding winds from massive stellar binaries likely shape the gas environment of the central SMBH, Sgr A*. Finally, black hole binaries in galactic nuclei could be a source for unusual gravitational wave events.
 
-However, multiple formation remains little studied in this context. This is a critical oversight, considering that the underlying physical processes are likely to be different in the strong tidal fields of the Galactic Center. In fact,  star formation proceeds differently in the Galactic Center, considering the observed young clockwise disk and its top-heavy mass function \citep{bartko+2010}. Additionally, theoretical studies have found that stellar evolution can be strongly perturbed by gas during periods of activity in a galactic nucleus \citep{cantiello+2021}. 
-%%Also cite Lu+2013
-%%Maybe more modern reference here?
+However, multiple formation remains little studied in this context. This is a critical oversight, since the underlying physical processes are likely to be different in the strong tidal fields of the Galactic Center. In fact, star formation proceeds differently in the Galactic Center, considering the observed young clockwise disk and its top-heavy mass function \citep{bartko+2010}. Additionally, theoretical studies have found that stellar evolution can be strongly perturbed by gas during periods of activity in a galactic nucleus \citep{cantiello+2021}. 
 
-%%Paraphrase the text below...
 My group will study the formation of multiple star systems in a Galactic Center, by adapting the existing \textsc{Starforge} simulation framework \citep{grudic+2021Starforge} to this environment. \textsc{Starforge} is a state-of-the-art numerical framework built around the \textsc{gizmo} Lagrangian meshless finite-mass MHD code \citep{HopkinsRaives2016a,GrudicGuszejnov2021a} for the purpose of modeling the star formation process from molecular cloud to stellar scales. Importantly, \textsc{Starforge} already includes all the relevant stellar feedback mechanisms. 
 
 As an initial step, we will perform simulations of cloud collapse with the gravitational potential of the central SMBH and nuclear star cluster added. While we will start with a static potential, our long-term goal would be to include a live SMBH and live star particles to model the old stars in the nuclear star cluster. We will also vary the initial conditions like the initial virial parameter, magnetic field, and cloud density to test the sensitivity of the results to the environmental conditions. Fortunately, we already have an idea of the initial conditions that are necessary to reproduce the observed young stellar populations in the Galactic Center, based on existing simulations of molecular cloud disruptions in the Galactic Center \citep{generozov+2022}. While these simulations lacked the resolution and physical ingredients necessary for analyzing multiple formation, they give import insights on the initial conditions. The new simulations will naturally form multiple stars and thus will give a model for the multiple star population in the Galactic Center.
 
 The resulting model could then be compared to observations. There are several binaries that are observed in the Galactic Center environment \citep{pfuhl+2014}, with likely more to come from future instruments on the ELT. I will work together with the IR observational group at MPE to compare our models with current and future binary star observations.
-% [Need to be more specfic about future observations here.]
-% [Theory is useful because we cannot get the initial conditions purely from observations.]
+
 
 These models would also have an associated rate of accretion onto Sgr A*, which would imply a certain level of activity in the Galactic Center in the recent past. This could be leveraged to further test the model, by making sure it would not predict too much `fossil' gamma and X-ray emission in the Galactic Center today. 
 
 This work will benefit from my existing close collaboration with the \textsc{Starforge} team, and especially my work analyzing the formation of multiple stars within these simulations. I recently wrote a paper describing how low mass ($\leq 1 M_{\odot}$) binary stars form together with their companions under typical Milky Way-like conditions. (Generozov et al. 2025, Nat. Astr. Accepted).
 
-In summary, my will provide a dynamic, empirically motivated models for a Galactic Center multiple population, providing insight into initial conditions that cannot be probed observationally.
+In summary, my group will provide a dynamic, empirically motivated model for the Galactic Center multiple population, providing insight into initial conditions that cannot be probed observationally.
 
-\subsubsection*{Disruptions of triples in the Galactic Center}
-
-Once multiple stars form they will be strongly perturbed by dynamical interactions with other stars, gas, and the central supermassive black hole. Tidal disruptions of binary stars are particularly noteworthy as a source of close-in stars and hypervelocity stars. Continued evolution of the remnant stars could lead to their own disruption and the production of bright, transient flares. 
-
-Tidal disruption of binary stars in galactic nuclei has received much attention and study. Tidal disruption of higher order multiples has received comparatively little attention. However, understanding the latter may be crucial to understanding the presence of the very close-in S-stars. The bright S-stars are mostly early B-type stars. At least half of early B-type stars are in triples or high order multiples \citep{offner+2023}. 
-The physical picture for triple disruption would be quite distinct from binary disruption, as the disruption will be a multi-stage process where first the outer companions are lost.
-
-My group will use loss cone theory to understand how the presence of outer companions affects the disruption process. In particular, we will analytically calculate the deposition rate of massive stars into the central 0.1 pc of the Galaxy, considering a triple population motivated by existing observations \citep{moe&distefano2017, shariat+2025}. Our models will take into account both massive perturbers and collisionless processes for refilling the loss cone. Our calculation can be compared to the existing work on tidal disruptions of binaries in the Galactic Center. 
-This work will benefit from my familiarity with loss cone theory in general \citep{stone+2018}, and binary disruptions in particular \citep{generozov&madigan2020,generozov&perets2022,generozov+2025}.
-
-In summary, I will quantify the effect of higher order companions on disruptions of multiple stars in the Galactic Center, and provide a new framework for future dynamical studies and observational comparisons.
 
 \subsubsection*{Population synthesis and gravitational wave sources}
 
-Higher order multiples also play a large role in the production of gravitational wave sources, considering the multiplicity statistics of massive stars. While some studies exist (e.g. \citealp{antonini+2016}), there is a paucity of theoretical ``surveys'' that systematically map out the space of possible outcomes, especially when compared to studies starting with binary stars. 
+Higher order multiples likely play a large role in the production of gravitational wave sources, considering the multiplicity statistics of massive stars (at least $\sim$70\% of O-stars are in triples or higher multiples; \citealp{offner+2023}). While some studies exist (e.g. \citealp{antonini+2016}), there is a paucity of theoretical ``surveys'' that systematically map out the space of possible outcomes, especially when compared to studies starting with binary stars. 
 
-Once again, I will start with an empirically motivated population of multiple systems (e.g. using recent fits to Gaia observations; \citealt{shariat+2025}). Following the evolution of these systems through their main sequence lifetimes to the formation of black holes involves tracking stellar evolutionary, binary evolutionary, and dynamical processes. The best tool for such a task would be multiple population synthesis code like MSE \citep{hamers+2021}, which combines very accurate modeling of dynamics, with analytic recipes for stellar and binary evolution. Thus, it can evolve a large ensemble of multiple systems over long timescales. Previously, I have used this tool to model the formation of the recently discovered black hole main sequence binary Gaia BH1 \citep{generozov&perets2024}, showing that triple evolution can more easily explain the orbit of this source than binary evolution.
+I will start with an empirically motivated population of multiple systems (drawn from fits to observed distributions; \citealt{moe&distefano2017,shariat+2025}). Following the evolution of these systems through their main sequence lifetimes to the formation of compact objects involves tracking stellar evolutionary, binary evolutionary, and dynamical processes. The best tool for such a task would be multiple population synthesis code like MSE \citep{hamers+2021}, which combines very accurate modeling of dynamics, with analytic recipes for stellar and binary evolution. Thus, it can evolve a large ensemble of multiple systems over long timescales. Previously, I have used this tool to model the formation of the recently discovered black hole-main sequence binary Gaia BH1 \citep{generozov&perets2024}, showing that triple evolution can more easily explain the orbit of this source than binary evolution.
 
-My goal will be to find how realistic higher order companions would affect existing results on the formation of gravitational wave sources from binaries. While many uncertainties would remain in the physics and initial conditions, we would quantify the impact of one known missing ingredient. Our predictions for gravitational wave events will be accompanied by predictions for other types of systems and phenomena (e.g. white dwarf and neutron star-main sequence binaries and stellar merger) that may be compared to observations, including Gaia. If the models over or under-predict particular sources they could be ruled out. 
+My goal will be to find how realistic higher order companions would affect existing results on the formation of gravitational wave sources from binaries. While many uncertainties would remain in the physics and initial conditions, we would quantify the impact of one known missing ingredient. Our predictions for gravitational wave events will be accompanied by predictions for other types of systems and phenomena (e.g. white dwarf and neutron star-main sequence binaries as well as stellar mergers) that could be compared to observations, including Gaia. If the models over or under-predict particular sources they could be ruled out. 
 
-Initially, I will focus on forward modeling gravitational wave sources and other systems, but eventually would like to adapt MSE to enable inverse modeling from observed systems (e.g. black hole black hole binaries from LIGO) to learn something about initial conditions and uncertain physical parameters. In parallel, I will work on improving the physical realism of MSE, including its treatment of the common envelope phase. 
-%%This is too vague and could open a whole can of worms(!)
-
+Initially, I will focus on forward modeling gravitational wave sources and other systems, but eventually would like to adapt MSE to enable inverse modeling from observed systems (e.g. black hole-black hole binaries from LIGO) to infer initial conditions and uncertain physical parameters. In parallel, I will work on improving the physical realism of MSE, including its treatment of stellar mergers and the common envelope phase. 
 
 
-\subsubsection*{Summary of future plans}
-I plan to work in parallel on the directions outlined here. In the first two years I will work on developing the initial simulation infrastructure for \textsc{Starforge} in the Galactic Center environment. 
-In parallel, I will work on triple population synthesis and disruptions in the Galactic Center. 
-I believe the latter two directions are well suited for student projects, considering the shallow learning curve and the modest resources required. One example student project could be performing fewbody interactions of triple stars 
-interacting with the central SMBH, and translating this into a distribution of orbits for the remnant stars after the disruption. 
-
-Over the next several years, I will focus on improving the star formation and population synthesis models. For example, including a live SMBH and background star particles in the \textsc{Starforge} simulations. This will be challenging, considering the density and complexity of the nuclear star cluster, and the feedback the SMBH would produce. Subsequently, I will also work on improving the physics in the multiple synthesis models, and incorporating inverse modeling.
-%%Rephrase??
-
-I believe there will be synergy between my work on the formation of stellar multiples and Prof. Lyra's work on planet formation, considering stellar companions influence the formation of planetary systems. 
-
+\subsubsection*{Summary of plans and timeline}
+In the first two years, I will adapt the \textsc{Starforge} framework to the Galactic Center, while in parallel working on multiple population synthesis studies of gravitational wave sources and other interesting binaries. Over the next several years, I will include a live SMBH and its feedback in the \textsc{Starforge} simulations, while adapting the multiple synthesis code, MSE, to allow inverse modeling.
   
-
-% \bibliographystyle{abbrvnat}
-% \bibliography{aanda}
 \begin{multicols}{2}
 \printbibliography[heading=myheading]
 \end{multicols}
 \end{document}
+
+
+% \subsubsection*{Disruptions of triples in the Galactic Center}
+
+% Once multiple stars form they will be strongly perturbed by dynamical interactions with other stars, gas, and the central supermassive black hole. Tidal disruptions of binary stars are particularly noteworthy as a source of close-in stars and hypervelocity stars. Continued evolution of the remnant stars could lead to their own disruption and the production of bright, transient flares. 
+
+% Tidal disruption of binary stars in galactic nuclei has received much attention and study. Tidal disruption of higher order multiples has received comparatively little attention. However, understanding the latter may be crucial to understanding the presence of the very close-in S-stars. The bright S-stars are mostly early B-type stars. At least half of early B-type stars are in triples or high order multiples \citep{offner+2023}. 
+% The physical picture for triple disruption would be quite distinct from binary disruption, as the disruption will be a multi-stage process where first the outer companions are lost.
+
+% My group will use loss cone theory to understand how the presence of outer companions affects the disruption process. In particular, we will analytically calculate the deposition rate of massive stars into the central 0.1 pc of the Galaxy, considering a triple population motivated by existing observations \citep{moe&distefano2017, shariat+2025}. Our models will take into account both massive perturbers and collisionless processes for refilling the loss cone. Our calculation can be compared to the existing work on tidal disruptions of binaries in the Galactic Center. 
+% This work will benefit from my familiarity with loss cone theory in general \citep{stone+2018}, and binary disruptions in particular \citep{generozov&madigan2020,generozov&perets2022,generozov+2025}.
+
+% In summary, I will quantify the effect of higher order companions on disruptions of multiple stars in the Galactic Center, and provide a new framework for future dynamical studies and observational comparisons.
+
+% \subsubsection*{Students}
+% Multiple population synthesis is especially well suited for student involvement, due to the modest computational demands and shallow learning curve. For example, students could explore the impact of outer companions on compact-object merger rates. I would also like to work with students on the tidal disruption of triple stars in galactic nuclei using (small) N-body simulations and analytic loss cone theory. Tidal disruption of binary stars in galactic nuclei has received much attention and study. Tidal disruption of higher order multiples has received comparatively little attention. However, higher order multiples may be crucial to understanding the early B-stars with central 0.05 pc of the Galaxy, considering at least half of early B-type stars are in triples or high order multiples \citep{offner+2023}. 
+
+% \subsubsection*{Department fit}
+% My focus on stellar multiplicity complements existing departmental strengths in stellar populations and planet formation. For example, there are natural synergies with Prof. Lyra’s work on planet formation, as stellar companions strongly influence protoplanetary disks.
