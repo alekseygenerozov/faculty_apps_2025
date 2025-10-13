@@ -1,7 +1,13 @@
-\documentclass[12pt]{article}
+\documentclass[11pt,a4paper]{article}
 % \usepackage{natbib}
 \usepackage{multicol}
-\usepackage[margin=1in]{geometry}
+\usepackage[margin=25mm]{geometry}
+\usepackage{times}
+\usepackage{setspace}
+\doublespacing
+\usepackage[subtle]{savetrees}
+\usepackage{titlesec}
+\titlespacing*{\subsubsection}{0pt}{0.7ex}{0.25ex}
 
 \newcommand*\aap{A\&A}
 \let\astap=\aap
@@ -93,8 +99,9 @@
 \rhead{\textbf{Aleksey Generozov}} \lhead{\textbf{Research statement}}
 {\noindent \textit{\textbf{\large Multiple formation and evolution in galactic nuclei and beyond}}}
 \vspace{2mm}
-Most massive galaxies contain supermassive black holes (SMBHs) at their center, with masses ranging from a million to ten billion times that of the sun. SMBH masses correlate with the velocity dispersions of stars far from their gravitational influence. One explanation for this phenomenon is black hole feedback. Material falling into black holes releases a significant amount of energy, affecting star formation and expelling a portion of a galaxy’s baryons. Thus,
-feedback explains why the observed abundance of baryons in galaxies is smaller than the mean cosmic abundance.
+
+% Most massive galaxies contain supermassive black holes (SMBHs) at their center, with masses ranging from a million to ten billion times that of the sun. SMBH masses correlate with the velocity dispersions of stars far from their gravitational influence. One explanation for this phenomenon is black hole feedback. Material falling into black holes releases a significant amount of energy, affecting star formation and expelling a portion of a galaxy’s baryons. Thus,
+% feedback explains why the observed abundance of baryons in galaxies is smaller than the mean cosmic abundance.
 
 Our Galactic Center, Sgr A*, offers a unique opportunity to study SMBHs and their environments. It is the only place where we can directly observe stellar orbits around an SMBH. In particular, the closest known stars to the SMBH (the S-stars) have been the subject of intense decades long study. Historically, these orbits provided crucial evidence for the existence of black holes, as recognized by the 2020 Nobel Prize in Physics. The orbits are still used for stringent tests of general relativity.
 
@@ -103,7 +110,7 @@ Multiple stars are connected to much of the phenomenology of the Galactic Center
 Multiple stars are also connected to the formation of gravitational wave sources.
 With of order a hundred black hole-black hole mergers detected by the LIGO/VIRGO there is a rising demand for population synthesis studies to understand the origins of the observed population. However, existing studies generally start with binary systems rather than higher multiples, though the latter is the more likely initial condition given the observed multiplicity statistics of massive stars. \textbf{My group will use the multiple population synthesis code, MSE \citep{hamers+2021}, to quantify the effect of outer companions on the production of gravitational wave sources.}
 
-My group will establish a research program centered on stellar multiples and their far-reaching astrophysical consequences. Over the next five years we will pursue two complementary thrusts: (1) adapting next-generation star formation simulations to model the formation of multiple systems in the unique environment of the Galactic Center, and (2) developing population synthesis models that quantify how higher-order multiples influence the production of gravitational wave sources. 
+My group will establish a research program centered on stellar multiples and their far-reaching astrophysical consequences. Over the next six years we will pursue two complementary thrusts: (1) adapting next-generation star formation simulations to model the formation of multiple systems in the unique environment of the Galactic Center, and (2) developing population synthesis models that quantify how higher-order multiples influence the production of gravitational wave sources. 
 
 \subsubsection*{Multiple formation in the Galactic Center}
 Binary and multiple star systems play a crucial role in the Galactic Center environment. Tidal disruptions of binary stars are the likely source of the close-in S-star cluster and hypervelocity stars \citep{hills1988,Gou+03} (a binary disruption origin is consistent with the latest observations of the Galactic Center \citealp{generozov+2025}). Additionally, colliding winds from massive stellar binaries likely shape the gas environment of the central SMBH, Sgr A*. Finally, black hole binaries in galactic nuclei could be a source for unusual gravitational wave events.
@@ -112,7 +119,7 @@ However, multiple formation remains little studied in this context. This is a cr
 
 My group will study the formation of multiple star systems in a Galactic Center, by adapting the existing \textsc{Starforge} simulation framework \citep{grudic+2021Starforge} to this environment. \textsc{Starforge} is a state-of-the-art numerical framework built around the \textsc{gizmo} Lagrangian meshless finite-mass MHD code \citep{HopkinsRaives2016a,GrudicGuszejnov2021a} for the purpose of modeling the star formation process from molecular cloud to stellar scales. Importantly, \textsc{Starforge} already includes all the relevant stellar feedback mechanisms. 
 
-As an initial step, we will perform simulations of cloud collapse with the gravitational potential of the central SMBH and nuclear star cluster added. While we will start with a static potential, our long-term goal would be to include a live SMBH and live star particles to model the old stars in the nuclear star cluster. We will also vary the initial conditions like the initial virial parameter, magnetic field, and cloud density to test the sensitivity of the results to the environmental conditions. Fortunately, we already have an idea of the initial conditions that are necessary to reproduce the observed young stellar populations in the Galactic Center, based on existing simulations of molecular cloud disruptions in the Galactic Center \citep{generozov+2022}. While these simulations lacked the resolution and physical ingredients necessary for analyzing multiple formation, they give import insights on the initial conditions. The new simulations will naturally form multiple stars and thus will give a model for the multiple star population in the Galactic Center.
+As an initial step, we will perform simulations of cloud collapse with the gravitational potential of the central SMBH and nuclear star cluster added. While we will start with a static potential, our long-term goal would be to include a live SMBH and live star particles to model the old stars in the nuclear star cluster. We will also vary the initial conditions like the initial virial parameter, magnetic field, and cloud density to test the sensitivity of the results to the environmental conditions. Fortunately, we already have an idea of the initial conditions that are necessary to reproduce the observed young stellar populations in the Galactic Center, based on existing simulations of molecular cloud disruptions in the Galactic Center \citep{generozov+2022}. While these simulations lacked the resolution and physical ingredients necessary for analyzing multiple formation, they give important insights on the initial conditions. The new simulations will naturally form multiple stars and thus will give a model for the multiple star population in the Galactic Center.
 
 The resulting model could then be compared to observations. There are several binaries that are observed in the Galactic Center environment \citep{pfuhl+2014}, with likely more to come from future instruments on the ELT. I will work together with the IR observational group at MPE to compare our models with current and future binary star observations.
 
@@ -135,12 +142,16 @@ My goal will be to find how realistic higher order companions would affect exist
 Initially, I will focus on forward modeling gravitational wave sources and other systems, but eventually would like to adapt MSE to enable inverse modeling from observed systems (e.g. black hole-black hole binaries from LIGO) to infer initial conditions and uncertain physical parameters. In parallel, I will work on improving the physical realism of MSE, including its treatment of stellar mergers and the common envelope phase. 
 
 
-\subsubsection*{Summary of plans and timeline}
-In the first two years, I will adapt the \textsc{Starforge} framework to the Galactic Center, while in parallel working on multiple population synthesis studies of gravitational wave sources and other interesting binaries. Over the next several years, I will include a live SMBH and its feedback in the \textsc{Starforge} simulations, while adapting the multiple synthesis code, MSE, to allow inverse modeling.
+% \subsubsection*{Summary of plans and timeline}
+% In the first two years, I will adapt the \textsc{Starforge} framework to the Galactic Center, while in parallel working on multiple population synthesis studies of gravitational wave sources and other interesting binaries. Over the next several years, I will include a live SMBH and its feedback in the \textsc{Starforge} simulations, while adapting the multiple synthesis code, MSE, to allow inverse modeling.
   
+\vspace{-5mm}
+\begin{singlespace}
 \begin{multicols}{2}
 \printbibliography[heading=myheading]
 \end{multicols}
+\end{singlespace}
+
 \end{document}
 
 
